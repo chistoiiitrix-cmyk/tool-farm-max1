@@ -1,0 +1,402 @@
+[
+  {
+    "slug": "character-counter",
+    "title": "Счетчик символов",
+    "h1": "Подсчет количества символов",
+    "desc": "С пробелами и без пробелов.",
+    "keywords": "счетчик символов, подсчет количества символов, character counter онлайн бесплатно, с пробелами и без пробелов.  ",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "writing"
+  },
+  {
+    "slug": "character-counter-excel",
+    "title": "Счетчик символов в Excel",
+    "h1": "Подсчет количества символов в Excel",
+    "desc": "С пробелами и без пробелов.  в Excel.",
+    "keywords": "счетчик символов, подсчет количества символов, character counter онлайн бесплатно, с пробелами и без пробелов.   в Excel",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "writing"
+  },
+  {
+    "slug": "character-counter-google-sheets",
+    "title": "Счетчик символов в Google Таблицах",
+    "h1": "Подсчет количества символов в Google Таблицах",
+    "desc": "С пробелами и без пробелов.  в Google Таблицах.",
+    "keywords": "счетчик символов, подсчет количества символов, character counter онлайн бесплатно, с пробелами и без пробелов.   в Google Таблицах",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "writing"
+  },
+  {
+    "slug": "character-counter-online",
+    "title": "Счетчик символов онлайн",
+    "h1": "Подсчет количества символов онлайн",
+    "desc": "С пробелами и без пробелов.  онлайн.",
+    "keywords": "счетчик символов, подсчет количества символов, character counter онлайн бесплатно, с пробелами и без пробелов.   онлайн",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "writing"
+  },
+  {
+    "slug": "character-counter-besplatno",
+    "title": "Счетчик символов бесплатно",
+    "h1": "Подсчет количества символов бесплатно",
+    "desc": "С пробелами и без пробелов.  бесплатно.",
+    "keywords": "счетчик символов, подсчет количества символов, character counter онлайн бесплатно, с пробелами и без пробелов.   бесплатно",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "writing"
+  },
+  {
+    "slug": "character-counter-bez-registracii",
+    "title": "Счетчик символов без регистрации",
+    "h1": "Подсчет количества символов без регистрации",
+    "desc": "С пробелами и без пробелов.  без регистрации.",
+    "keywords": "счетчик символов, подсчет количества символов, character counter онлайн бесплатно, с пробелами и без пробелов.   без регистрации",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "writing"
+  },
+  {
+    "slug": "character-counter-rf",
+    "title": "Счетчик символов РФ",
+    "h1": "Подсчет количества символов РФ",
+    "desc": "С пробелами и без пробелов.  РФ.",
+    "keywords": "счетчик символов, подсчет количества символов, character counter онлайн бесплатно, с пробелами и без пробелов.   РФ",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "writing"
+  },
+  {
+    "slug": "character-counter-skachat",
+    "title": "Счетчик символов скачать",
+    "h1": "Подсчет количества символов скачать",
+    "desc": "С пробелами и без пробелов.  скачать.",
+    "keywords": "счетчик символов, подсчет количества символов, character counter онлайн бесплатно, с пробелами и без пробелов.   скачать",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "writing"
+  },
+  {
+    "slug": "character-counter-2026",
+    "title": "Счетчик символов 2026",
+    "h1": "Подсчет количества символов 2026",
+    "desc": "С пробелами и без пробелов.  2026.",
+    "keywords": "счетчик символов, подсчет количества символов, character counter онлайн бесплатно, с пробелами и без пробелов.   2026",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "writing"
+  },
+  {
+    "slug": "character-counter-dlya-raboty",
+    "title": "Счетчик символов для работы",
+    "h1": "Подсчет количества символов для работы",
+    "desc": "С пробелами и без пробелов.  для работы.",
+    "keywords": "счетчик символов, подсчет количества символов, character counter онлайн бесплатно, с пробелами и без пробелов.   для работы",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "writing"
+  },
+  {
+    "slug": "extract-emails",
+    "title": "Извлечь Email",
+    "h1": "Найти все Email в тексте",
+    "desc": "Вытаскивает почты regex.",
+    "keywords": "извлечь email, найти все email в тексте, extract emails онлайн бесплатно, вытаскивает почты regex.  ",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-emails-excel",
+    "title": "Извлечь Email в Excel",
+    "h1": "Найти все Email в тексте в Excel",
+    "desc": "Вытаскивает почты regex.  в Excel.",
+    "keywords": "извлечь email, найти все email в тексте, extract emails онлайн бесплатно, вытаскивает почты regex.   в Excel",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-emails-google-sheets",
+    "title": "Извлечь Email в Google Таблицах",
+    "h1": "Найти все Email в тексте в Google Таблицах",
+    "desc": "Вытаскивает почты regex.  в Google Таблицах.",
+    "keywords": "извлечь email, найти все email в тексте, extract emails онлайн бесплатно, вытаскивает почты regex.   в Google Таблицах",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-emails-online",
+    "title": "Извлечь Email онлайн",
+    "h1": "Найти все Email в тексте онлайн",
+    "desc": "Вытаскивает почты regex.  онлайн.",
+    "keywords": "извлечь email, найти все email в тексте, extract emails онлайн бесплатно, вытаскивает почты regex.   онлайн",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-emails-besplatno",
+    "title": "Извлечь Email бесплатно",
+    "h1": "Найти все Email в тексте бесплатно",
+    "desc": "Вытаскивает почты regex.  бесплатно.",
+    "keywords": "извлечь email, найти все email в тексте, extract emails онлайн бесплатно, вытаскивает почты regex.   бесплатно",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-emails-bez-registracii",
+    "title": "Извлечь Email без регистрации",
+    "h1": "Найти все Email в тексте без регистрации",
+    "desc": "Вытаскивает почты regex.  без регистрации.",
+    "keywords": "извлечь email, найти все email в тексте, extract emails онлайн бесплатно, вытаскивает почты regex.   без регистрации",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-emails-rf",
+    "title": "Извлечь Email РФ",
+    "h1": "Найти все Email в тексте РФ",
+    "desc": "Вытаскивает почты regex.  РФ.",
+    "keywords": "извлечь email, найти все email в тексте, extract emails онлайн бесплатно, вытаскивает почты regex.   РФ",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-emails-skachat",
+    "title": "Извлечь Email скачать",
+    "h1": "Найти все Email в тексте скачать",
+    "desc": "Вытаскивает почты regex.  скачать.",
+    "keywords": "извлечь email, найти все email в тексте, extract emails онлайн бесплатно, вытаскивает почты regex.   скачать",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-emails-2026",
+    "title": "Извлечь Email 2026",
+    "h1": "Найти все Email в тексте 2026",
+    "desc": "Вытаскивает почты regex.  2026.",
+    "keywords": "извлечь email, найти все email в тексте, extract emails онлайн бесплатно, вытаскивает почты regex.   2026",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-emails-dlya-raboty",
+    "title": "Извлечь Email для работы",
+    "h1": "Найти все Email в тексте для работы",
+    "desc": "Вытаскивает почты regex.  для работы.",
+    "keywords": "извлечь email, найти все email в тексте, extract emails онлайн бесплатно, вытаскивает почты regex.   для работы",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-urls",
+    "title": "Извлечь ссылки",
+    "h1": "Найти все URL",
+    "desc": "Вытаскивает ссылки.",
+    "keywords": "извлечь ссылки, найти все url, extract urls онлайн бесплатно, вытаскивает ссылки.  ",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-urls-excel",
+    "title": "Извлечь ссылки в Excel",
+    "h1": "Найти все URL в Excel",
+    "desc": "Вытаскивает ссылки.  в Excel.",
+    "keywords": "извлечь ссылки, найти все url, extract urls онлайн бесплатно, вытаскивает ссылки.   в Excel",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-urls-google-sheets",
+    "title": "Извлечь ссылки в Google Таблицах",
+    "h1": "Найти все URL в Google Таблицах",
+    "desc": "Вытаскивает ссылки.  в Google Таблицах.",
+    "keywords": "извлечь ссылки, найти все url, extract urls онлайн бесплатно, вытаскивает ссылки.   в Google Таблицах",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-urls-online",
+    "title": "Извлечь ссылки онлайн",
+    "h1": "Найти все URL онлайн",
+    "desc": "Вытаскивает ссылки.  онлайн.",
+    "keywords": "извлечь ссылки, найти все url, extract urls онлайн бесплатно, вытаскивает ссылки.   онлайн",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-urls-besplatno",
+    "title": "Извлечь ссылки бесплатно",
+    "h1": "Найти все URL бесплатно",
+    "desc": "Вытаскивает ссылки.  бесплатно.",
+    "keywords": "извлечь ссылки, найти все url, extract urls онлайн бесплатно, вытаскивает ссылки.   бесплатно",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-urls-bez-registracii",
+    "title": "Извлечь ссылки без регистрации",
+    "h1": "Найти все URL без регистрации",
+    "desc": "Вытаскивает ссылки.  без регистрации.",
+    "keywords": "извлечь ссылки, найти все url, extract urls онлайн бесплатно, вытаскивает ссылки.   без регистрации",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-urls-rf",
+    "title": "Извлечь ссылки РФ",
+    "h1": "Найти все URL РФ",
+    "desc": "Вытаскивает ссылки.  РФ.",
+    "keywords": "извлечь ссылки, найти все url, extract urls онлайн бесплатно, вытаскивает ссылки.   РФ",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-urls-skachat",
+    "title": "Извлечь ссылки скачать",
+    "h1": "Найти все URL скачать",
+    "desc": "Вытаскивает ссылки.  скачать.",
+    "keywords": "извлечь ссылки, найти все url, extract urls онлайн бесплатно, вытаскивает ссылки.   скачать",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-urls-2026",
+    "title": "Извлечь ссылки 2026",
+    "h1": "Найти все URL 2026",
+    "desc": "Вытаскивает ссылки.  2026.",
+    "keywords": "извлечь ссылки, найти все url, extract urls онлайн бесплатно, вытаскивает ссылки.   2026",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-urls-dlya-raboty",
+    "title": "Извлечь ссылки для работы",
+    "h1": "Найти все URL для работы",
+    "desc": "Вытаскивает ссылки.  для работы.",
+    "keywords": "извлечь ссылки, найти все url, extract urls онлайн бесплатно, вытаскивает ссылки.   для работы",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-numbers",
+    "title": "Извлечь цифры",
+    "h1": "Найти все числа",
+    "desc": "Вытаскивает числа.",
+    "keywords": "извлечь цифры, найти все числа, extract numbers онлайн бесплатно, вытаскивает числа.  ",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-numbers-excel",
+    "title": "Извлечь цифры в Excel",
+    "h1": "Найти все числа в Excel",
+    "desc": "Вытаскивает числа.  в Excel.",
+    "keywords": "извлечь цифры, найти все числа, extract numbers онлайн бесплатно, вытаскивает числа.   в Excel",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-numbers-google-sheets",
+    "title": "Извлечь цифры в Google Таблицах",
+    "h1": "Найти все числа в Google Таблицах",
+    "desc": "Вытаскивает числа.  в Google Таблицах.",
+    "keywords": "извлечь цифры, найти все числа, extract numbers онлайн бесплатно, вытаскивает числа.   в Google Таблицах",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-numbers-online",
+    "title": "Извлечь цифры онлайн",
+    "h1": "Найти все числа онлайн",
+    "desc": "Вытаскивает числа.  онлайн.",
+    "keywords": "извлечь цифры, найти все числа, extract numbers онлайн бесплатно, вытаскивает числа.   онлайн",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-numbers-besplatno",
+    "title": "Извлечь цифры бесплатно",
+    "h1": "Найти все числа бесплатно",
+    "desc": "Вытаскивает числа.  бесплатно.",
+    "keywords": "извлечь цифры, найти все числа, extract numbers онлайн бесплатно, вытаскивает числа.   бесплатно",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-numbers-bez-registracii",
+    "title": "Извлечь цифры без регистрации",
+    "h1": "Найти все числа без регистрации",
+    "desc": "Вытаскивает числа.  без регистрации.",
+    "keywords": "извлечь цифры, найти все числа, extract numbers онлайн бесплатно, вытаскивает числа.   без регистрации",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-numbers-rf",
+    "title": "Извлечь цифры РФ",
+    "h1": "Найти все числа РФ",
+    "desc": "Вытаскивает числа.  РФ.",
+    "keywords": "извлечь цифры, найти все числа, extract numbers онлайн бесплатно, вытаскивает числа.   РФ",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-numbers-skachat",
+    "title": "Извлечь цифры скачать",
+    "h1": "Найти все числа скачать",
+    "desc": "Вытаскивает числа.  скачать.",
+    "keywords": "извлечь цифры, найти все числа, extract numbers онлайн бесплатно, вытаскивает числа.   скачать",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-numbers-2026",
+    "title": "Извлечь цифры 2026",
+    "h1": "Найти все числа 2026",
+    "desc": "Вытаскивает числа.  2026.",
+    "keywords": "извлечь цифры, найти все числа, extract numbers онлайн бесплатно, вытаскивает числа.   2026",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  },
+  {
+    "slug": "extract-numbers-dlya-raboty",
+    "title": "Извлечь цифры для работы",
+    "h1": "Найти все числа для работы",
+    "desc": "Вытаскивает числа.  для работы.",
+    "keywords": "извлечь цифры, найти все числа, extract numbers онлайн бесплатно, вытаскивает числа.   для работы",
+    "js_func": "wordCount",
+    "placeholder": "Вставь текст сюда...",
+    "affiliate_niche": "none"
+  }
+]
